@@ -14,6 +14,11 @@ A minimal coding agent that runs in your terminal. Built with TypeScript, React 
 - **Conversation memory** — Maintains context across turns
 - **Streaming-friendly** — Loading spinner while the agent thinks
 
+
+
+https://github.com/user-attachments/assets/d29bb070-6f62-462f-a776-e618955ac2b7
+
+
 ## Architecture
 
 ```
